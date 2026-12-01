@@ -96,13 +96,6 @@ main{position:relative}
 .vid .wrap{position:relative}
 .frame{position:relative;aspect-ratio:16/9;border-radius:22px;overflow:hidden;background:var(--navy);box-shadow:0 40px 90px -30px rgba(0,0,0,.7),0 0 0 1px rgba(138,214,245,.14)}
 .frame video{position:absolute;inset:0;width:100%;height:100%;background:#000}
-.ph{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:24px}
-.ph .gridbg{position:absolute;inset:0}
-.ph .in{position:relative}
-.play{width:clamp(66px,9vw,96px);height:clamp(66px,9vw,96px);border-radius:50%;margin:0 auto 20px;display:grid;place-items:center;background:rgba(255,255,255,.08);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.25)}
-.play svg{width:36%;height:36%;margin-left:6%;fill:#fff}
-.ph b{display:block;font:600 clamp(18px,2.2vw,24px) "Inter Tight",Inter,system-ui,sans-serif;color:#fff}
-.ph small{display:block;color:#93a9bd;font-size:15px;margin-top:4px}
 .vcap{margin-top:22px;color:#93a9bd;font-size:15.5px}
 .vcap strong{color:#fff;font-weight:600}
 
@@ -415,21 +408,9 @@ footer p{margin:0}
   <section class="vid" id="video">
     <div class="wrap">
       <div class="frame rv">
-        <!--
-          VÍDEO: quando os arquivos estiverem no site, apagar o bloco .ph abaixo e usar:
-          <video controls preload="none" poster="capa.jpg" playsinline>
-            <source src="MOSTAFACAD_Video_Web.mp4" type="video/mp4">
-          </video>
-          (preload="none": a página carrega só a capa; o vídeo só baixa ao apertar Play. Sem autoplay.)
-        -->
-        <div class="ph">
-          <div class="gridbg"></div>
-          <div class="in">
-            <div class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 4v16l14-8z"/></svg></div>
-            <b data-i="v1">Vídeo de apresentação</b>
-            <small data-i="v2">Em breve aqui</small>
-          </div>
-        </div>
+        <video controls preload="none" poster="capa.jpg" playsinline>
+          <source src="MOSTAFACAD_Video_Web.mp4" type="video/mp4">
+        </video>
       </div>
       <p class="vcap rv" data-i="v3"><strong>O MOSTAFACAD em três minutos</strong> — da topografia à rede pronta.</p>
     </div>
@@ -585,7 +566,7 @@ const EN={
   h1:'From topography to a complete network. <span>Automatically.</span>',
   lead:"MOSTAFACAD lays out, sizes and draws sewer collection networks straight from the topography file — ready for AutoCAD and compatible with SANCAD.",
   cta:"Watch the presentation",soon:"Next version coming soon, on this page",
-  v1:"Presentation video",v2:"Coming soon",v3:"<strong>MOSTAFACAD in three minutes</strong> — from topography to a finished network.",
+  v3:"<strong>MOSTAFACAD in three minutes</strong> — from topography to a finished network.",
   n0:"A new way to design",n1:"Until now, every pipe was laid out by hand.",
   n2:"The best-known design programs on the market calculate hydraulics very well, but they rely on the designer to define the layout: click by click, pipe by pipe, manhole by manhole. In a large catchment, that means days of repetitive work before the real design thinking even starts.",
   n3:"MOSTAFACAD changes that. It reads the topography, understands the streets, the blocks and the terrain, and lays out the entire network on its own — following the ground, the design rules and the drawing standard designers already know. The designer stops drawing and starts reviewing and deciding.",
