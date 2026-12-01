@@ -128,9 +128,6 @@ main{position:relative}
 .f svg{width:34px;height:34px;color:var(--cyan-d);margin-bottom:18px}
 .f h3{font-size:18px;margin:0 0 8px;letter-spacing:-.01em}
 .f p{margin:0;color:var(--muted);font-size:15px;line-height:1.55}
-.rules{margin-top:56px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
-.rules span.t{font-weight:600;margin-right:8px;font-size:15.5px}
-.chip{font-size:14.5px;padding:9px 15px;border-radius:999px;border:1px solid var(--hair);background:#fff;white-space:nowrap}
 
 /* steps */
 .steps{list-style:none;margin:64px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:26px;position:relative}
@@ -472,15 +469,6 @@ footer p{margin:0}
         <div class="f rv d2"><svg viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 13a10 10 0 0 1 18-3M27 21a10 10 0 0 1-18 3" stroke-linecap="round"/><path d="M25 5v5h-5M9 29v-5h5" stroke-linecap="round" stroke-linejoin="round"/></svg><h3 data-i="f14">Ida e volta com o AutoCAD</h3><p data-i="f15">Ajuste o desenho no AutoCAD e importe as alterações; o programa recalcula tudo. O arquivo original nunca é modificado.</p></div>
         <div class="f rv d3"><svg viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M17 4v4M17 26v4M4 17h4M26 17h4M8 8l3 3M26 26l-3-3M26 8l-3 3M8 26l3-3" stroke-linecap="round"/><circle cx="17" cy="17" r="6"/></svg><h3 data-i="f16">Ajustável por projeto</h3><p data-i="f17">População, per capita, K1, recobrimentos, diâmetro mínimo e profundidade máxima — tudo editável.</p></div>
       </div>
-      <div class="rules rv">
-        <span class="t" data-i="r0">Regras de projeto embutidas:</span>
-        <span class="chip" data-i="r1">1 saída e até 3 entradas por PV</span>
-        <span class="chip" data-i="r2">PVs a no máximo 100 m</span>
-        <span class="chip" data-i="r3">Lâmina máxima de 75%</span>
-        <span class="chip" data-i="r4">Profundidade máxima de 2 a 7 m</span>
-        <span class="chip" data-i="r5">Rede sem laços</span>
-        <span class="chip" data-i="r6">Tubulação afastada do meio-fio</span>
-      </div>
     </div>
   </section>
 
@@ -528,7 +516,7 @@ footer p{margin:0}
           <span class="badge"><i></i><span data-i="g2">Em breve</span></span>
           <h3 data-i="g3">MOSTAFACAD para Windows</h3>
           <p data-i="g4">O programa está em desenvolvimento ativo. Assim que a próxima versão estiver pronta, o instalador ficará disponível nesta página.</p>
-          <div class="mail"><span data-i="g10">Fale com o autor</span><a href="mailto:mostafasamimi342@gmail.com">mostafasamimi342@gmail.com</a></div>
+          <div class="mail"><span data-i="g10">Fale com o autor</span><a href="mailto:contato@mostafacad.com.br">contato@mostafacad.com.br</a></div>
         </div>
         <div class="lic rv d1">
           <h3 data-i="g5">Licença por computador</h3>
@@ -552,7 +540,7 @@ footer p{margin:0}
     </div>
     <div>
       <p class="copy" data-i="ft2">© Sayed Mostafa Samimi. Todos os direitos reservados.</p>
-      <p class="fine"><a href="mailto:mostafasamimi342@gmail.com" class="fmail">mostafasamimi342@gmail.com</a></p>
+      <p class="fine"><a href="mailto:contato@mostafacad.com.br" class="fmail">contato@mostafacad.com.br</a></p>
       <p class="fine" data-i="ft3">Cópia, distribuição e engenharia reversa não autorizadas.</p>
     </div>
   </div>
@@ -582,7 +570,6 @@ const EN={
   f12:"Single or double network",f13:"Double networks on the sidewalk or in the street, as the project requires.",
   f14:"Round trip with AutoCAD",f15:"Adjust the drawing in AutoCAD and import the changes; the program recalculates everything. The original file is never modified.",
   f16:"Adjustable per project",f17:"Population, per-capita flow, K1, cover depths, minimum diameter and maximum depth — all editable.",
-  r0:"Built-in design rules:",r1:"1 outlet and up to 3 inlets per manhole",r2:"Manholes at most 100 m apart",r3:"Maximum flow depth of 75%",r4:"Maximum depth from 2 to 7 m",r5:"No loops in the network",r6:"Pipes kept clear of the curb",
   k1e:"How it works · 1",k1h:"The topography.",k1p:"It all starts with the topography file: contour lines, blocks and streets. The program reads the terrain the way a designer does.",
   k2e:"How it works · 2",k2h:"Streets and blocks.",k2p:"It recognises streets, blocks and lots — including the empty ones, which will be tomorrow's homes.",
   k3e:"How it works · 3",k3h:"The network draws itself.",k3p:"The network is laid out automatically, always flowing downhill: from every dead end to the lowest point of the catchment.",
