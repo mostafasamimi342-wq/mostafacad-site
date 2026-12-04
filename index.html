@@ -90,6 +90,10 @@ h2{font-size:clamp(32px,4.6vw,52px);line-height:1.06;font-weight:700;letter-spac
 .btn:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
 .btn svg{width:16px;height:16px;fill:var(--cyan-d)}
 .soon{display:inline-flex;align-items:center;gap:10px;font-size:15px;color:#b9c9d8}
+.btn.btn2{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.35)}
+.btn.btn2 svg{fill:var(--cyan-l)}
+.soon{flex-wrap:wrap}
+.soon a{color:var(--cyan-l);white-space:nowrap}
 .soon i{width:8px;height:8px;border-radius:50%;background:var(--cyan-l);animation:pulse 2.4s infinite}
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(138,214,245,.5)}70%{box-shadow:0 0 0 10px rgba(138,214,245,0)}100%{box-shadow:0 0 0 0 rgba(138,214,245,0)}}
 .cue{position:absolute;left:50%;bottom:28px;transform:translateX(-50%);width:2px;height:54px;background:rgba(255,255,255,.15);overflow:hidden;border-radius:2px}
@@ -371,7 +375,7 @@ footer p{margin:0}
         <a href="#nova-forma" data-i="nav1">O programa</a>
         <a href="#como-funciona" data-i="nav2">Como funciona</a>
         <a href="#autor" data-i="nav3">O autor</a>
-        <a href="#como-obter" data-i="nav4">Como obter</a>
+        <a href="#como-obter" data-i="nav4">Baixar</a>
         <div class="lang" role="group" aria-label="Idioma / Language">
           <button type="button" data-l="pt" aria-pressed="true">PT</button>
           <button type="button" data-l="en" aria-pressed="false">EN</button>
@@ -385,8 +389,9 @@ footer p{margin:0}
     <h1 data-i="h1">Da topografia à rede completa. <span>Automaticamente.</span></h1>
     <p class="lead" data-i="lead">O MOSTAFACAD traça, dimensiona e desenha redes coletoras de esgoto a partir do arquivo de topografia — pronto para o AutoCAD e compatível com o SANCAD.</p>
     <div class="cta">
-      <a class="btn" href="#video"><svg viewBox="0 0 24 24"><path d="M7 4.5v15l12.5-7.5z"/></svg><span data-i="cta">Assistir à apresentação</span></a>
-      <span class="soon"><i></i><span data-i="soon">Próxima versão em breve, nesta página</span></span>
+      <a class="btn" href="https://github.com/mostafasamimi342-wq/mostafacad-site/releases/latest/download/MOSTAFACAD-Setup.exe"><svg viewBox="0 0 24 24"><path d="M11 3h2v10.2l3.6-3.6 1.4 1.4-6 6-6-6 1.4-1.4 3.6 3.6zM5 19h14v2H5z"/></svg><span data-i="cta">Baixar para Windows</span></a>
+      <a class="btn btn2" href="#video"><svg viewBox="0 0 24 24"><path d="M7 4.5v15l12.5-7.5z"/></svg><span data-i="cta2">Assistir à apresentação</span></a>
+      <span class="soon"><i></i><span data-i="soon">Versão 8.4.4 · Windows 10 e 11 · 48 MB</span>·<a href="#como-obter" data-i="soon2">como ativar</a></span>
     </div>
   </div>
   <div class="cue" aria-hidden="true"></div>
@@ -565,11 +570,11 @@ footer p{margin:0}
 <script>
 {
 const EN={
-  nav1:"The software",nav2:"How it works",nav3:"The author",nav4:"Get it",
+  nav1:"The software",nav2:"How it works",nav3:"The author",nav4:"Download",
   tag:"Sanitary sewer network design",
   h1:'From topography to a complete network. <span>Automatically.</span>',
   lead:"MOSTAFACAD lays out, sizes and draws sewer collection networks straight from the topography file — ready for AutoCAD and compatible with SANCAD.",
-  cta:"Watch the presentation",soon:"Next version coming soon, on this page",
+  cta:"Download for Windows",cta2:"Watch the presentation",soon:"Version 8.4.4 · Windows 10 and 11 · 48 MB",soon2:"how to activate",
   v3:"<strong>MOSTAFACAD in three minutes</strong> — from topography to a finished network.",
   n0:"A new way to design",n1:"Until now, every pipe was laid out by hand.",
   n2:"The best-known design programs on the market calculate hydraulics very well, but they rely on the designer to define the layout: click by click, pipe by pipe, manhole by manhole. In a large catchment, that means days of repetitive work before the real design thinking even starts.",
